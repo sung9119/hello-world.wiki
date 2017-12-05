@@ -1,10 +1,13 @@
-## 제목
-여기는 본문
+## 자바1일차
 
-* 리스트 1
-* 리스트 2
 
-> 여기는 인용문 입니다.
+* github 사용법 숙지
+  https://github.com 접속 후 가입
+
+* Markdown 문법 사용법 
+
+
+> Helloworld.java
 ```
 package helloworld;
 
